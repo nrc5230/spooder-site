@@ -10,5 +10,6 @@ Plain HTML, no build step. Pages:
 | `/about/` | `about/index.html` — about Spooder LLC and the founder |
 | `/contact/` | `contact/index.html` — "Bang my line" (nick@spooder.app) |
 | `/privacy/` | `privacy/index.html` — privacy policy for the site and the app |
+| `/terms/` | `terms/index.html` — terms of use for the app; the app links here and to `/privacy/` |
 
 Shared styling lives in `styles.css`. Brand tokens (colors, Nunito, hex-web motif) mirror `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.
