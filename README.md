@@ -12,4 +12,4 @@ Plain HTML, no build step. Pages:
 | `/privacy/` | `privacy/index.html` — privacy policy for the site and the app |
 | `/terms/` | `terms/index.html` — terms of use for the app; the app links here and to `/privacy/` |
 
-Shared styling lives in `styles.css`. Brand tokens (colors, Nunito, hex-web motif) mirror `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.
+Shared styling lives in `styles.css`. Brand tokens (colors, the system font, the web motif) mirror `Palette.swift` and `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.
