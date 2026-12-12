@@ -14,7 +14,7 @@
     // A friend code: spdr- and groups of hex.
     hi: { shape: /^spdr-[0-9a-f-]{1,440}$/, open: "spooder://hi?code=" },
     // A scanned My Code: a 64-character key, then its other fields.
-    add: { shape: /^key=[0-9a-f]{64}(&[a-z]{1,4}=[A-Za-z0-9%._~-]{0,300}){0,4}$/, open: "spooder://add?" }
+    add: { shape: /^key=[0-9a-f]{64}(&[a-z]{1,4}=[A-Za-z0-9%._~-]{0,1300}){0,4}$/, open: "spooder://add?" }
   };
 
   function show(id) {
