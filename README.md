@@ -11,5 +11,9 @@ Plain HTML, no build step. Pages:
 | `/contact/` | `contact/index.html` — "Bang my line" (nick@spooder.app) |
 | `/privacy/` | `privacy/index.html` — privacy policy for the site and the app |
 | `/terms/` | `terms/index.html` — terms of use for the app; the app links here and to `/privacy/` |
+| `/e/`, `/hi/`, `/add/` | `e/index.html`, `hi/index.html`, `add/index.html` — where a link shared from the app lands on a phone without it: an event (`/e/#<event id>`), a friend code (`/hi/#spdr-…`), a My Code QR read by the Camera (`/add/#key=…`). What follows the `#` never reaches GitHub; `link.js` reads it in the browser to build the "Open in Spooder" button. These pages load nothing from another site and aren't indexed. Set `STORE` in `link.js` when there's an App Store address |
+| `/.well-known/apple-app-site-association` | Tells iOS that links to `/e/`, `/hi/` and `/add/` open the app (team `68YJM579JA`, bundle `com.spooder.ios`). `.nojekyll` is what makes GitHub Pages serve the dot-folder; don't remove it |
 
-Shared styling lives in `styles.css`. Brand tokens (colors, Nunito, hex-web motif) mirror `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.
+The privacy policy's section on the Site describes the link pages; keep the two in step.
+
+Shared styling lives in `styles.css`. Brand tokens (colors, the system font, the web motif) mirror `Palette.swift` and `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.

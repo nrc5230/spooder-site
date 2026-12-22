@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["68YJM579JA.com.spooder.ios"],
+        "components": [
+          { "/": "/e", "comment": "A public event's link" },
+          { "/": "/e/", "comment": "A public event's link" },
+          { "/": "/hi", "comment": "A friend code's link" },
+          { "/": "/hi/", "comment": "A friend code's link" },
+          { "/": "/add", "comment": "A My Code QR, read by the Camera" },
+          { "/": "/add/", "comment": "A My Code QR, read by the Camera" }
+        ]
+      }
+    ]
+  }
+}
