@@ -154,9 +154,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   list-style: none;
   counter-reset: step;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 16.5rem));
-  justify-content: center;
-  gap: 2.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
 }
 .screen-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 12px; }
 .screen { text-align: center; counter-increment: step; }
@@ -285,7 +284,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   .hero { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding: 1.25rem 0 3rem; }
   /* One screen at a time, with the next one peeking in. */
   .screen-row {
-    grid-template-columns: repeat(3, 15rem);
+    grid-template-columns: repeat(4, 15rem);
     justify-content: start;
     gap: 1.75rem;
     margin: 0 -1.25rem;

@@ -20,7 +20,7 @@ The privacy policy's section on the Site describes the link pages; keep the two 
 
 The site speaks as one person: "I", not "we" (the privacy policy and terms say "Spooder"). Copy follows the app's voice rules (`AGENTS.md` in the app repo, "Copy & voice"): contractions, no em-dashes, Title Case buttons, and Web and Event as the only nouns for a gathering (not plan, crew or group chat). Every claim has to match the app, the privacy policy and the terms.
 
-`screens/` holds the home page's app screens, light and dark: 640px WebP, shot in the iPhone 17 Simulator from a debug build with made-up sample data. Reshoot them when those screens change.
+`screens/` holds the home page's app screens, light and dark: 640px WebP, shot in the iPhone 17 Simulator from a debug build with made-up sample data. They tell one story about one event, Wing Night: the wall, a DM with its flyer, the private Web tied to it, and its public chat. Reshoot them together when those screens change.
 
 `og.png`, `og-invite.png` (`/e/`) and `og-hi.png` (`/hi/`) are the 1200x630 previews that show when a link is shared. The flyers on the home page use the app's own inks and lettering.
 
