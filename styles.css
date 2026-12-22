@@ -105,14 +105,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   box-shadow: 0 12px 32px var(--icon-shadow);
   display: block;
 }
-.eyebrow {
-  margin-top: 2rem;
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--accent);
-}
 .hero h1 {
-  margin-top: 0.5rem;
+  margin-top: 1.75rem;
   font-size: clamp(2.25rem, 6vw, 3.5rem);
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -129,6 +123,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   text-wrap: pretty;
 }
 .hero-cta { margin-top: 1.75rem; }
+.cta-note { text-wrap: balance; margin-top: 0.75rem; font-size: 0.9375rem; color: var(--muted); }
 .button {
   display: inline-flex;
   align-items: center;
@@ -214,6 +209,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 }
 .closing p { margin-top: 0.75rem; color: var(--muted); font-size: 1.0625rem; }
 .closing p a { font-weight: 600; }
+.closing .hero-cta { margin-top: 1.5rem; }
+.closing .button { color: var(--on-accent); font-weight: 700; }
 .closing .maker { margin-top: 2.5rem; font-size: 0.9375rem; }
 .wide .site-header { max-width: 64rem; }
 
