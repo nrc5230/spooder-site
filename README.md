@@ -20,4 +20,6 @@ The privacy policy's section on the Site describes the link pages; keep the two 
 
 Copy follows the app's voice rules (`AGENTS.md` in the app repo, "Copy & voice"): contractions, no em-dashes, Title Case buttons, and Web and Event as the only nouns for a gathering (not plan, crew or group chat). Every claim has to match the app, the privacy policy and the terms.
 
+`screens/` holds the home page's app screens, light and dark: 640px WebP, shot in the iPhone 17 Simulator from a debug build with made-up sample data. Reshoot them when those screens change.
+
 Shared styling lives in `styles.css`. Brand tokens (colors, the system font, the web motif) mirror `Palette.swift` and `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.
