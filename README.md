@@ -14,7 +14,7 @@ Plain HTML, no build step. Pages:
 | `/e/`, `/hi/`, `/add/` | `e/index.html`, `hi/index.html`, `add/index.html` — where a link shared from the app lands on a phone without it: an event (`/e/#<event id>`), a friend code (`/hi/#spdr-…`), a My Code QR read by the Camera (`/add/#key=…`). What follows the `#` never reaches GitHub; `link.js` reads it in the browser to build the "Open in Spooder" button. These pages load nothing from another site and aren't indexed. `link.js` accepts only the link shapes the app writes (`EventLink.swift`, `FriendCode.swift`), so change them together |
 | `/.well-known/apple-app-site-association` | Tells iOS that links to `/e/`, `/hi/` and `/add/` open the app (team `68YJM579JA`, bundle `com.spooder.ios`). `.nojekyll` is what makes GitHub Pages serve the dot-folder; don't remove it |
 
-The site is in its TestFlight phase. "Join the Beta" on `/`, "Get the Beta" on `/e/`, `/hi/` and `/add/`, and the TestFlight link on `/about/` all go to the public link, https://testflight.apple.com/join/QYAYTnXE. At the App Store release, replace those links and the beta wording on those pages, `/privacy/` and `/terms/`.
+The site is in its TestFlight phase. "Join the Beta" on `/`, `/e/`, `/hi/` and `/add/`, and the TestFlight link on `/about/` all go to the public link, https://testflight.apple.com/join/QYAYTnXE. At the App Store release, replace those links and the beta wording on those pages, `/privacy/` and `/terms/`.
 
 The privacy policy's section on the Site describes the link pages; keep the two in step.
 
@@ -22,6 +22,6 @@ The site speaks as one person: "I", not "we" (the privacy policy and terms say "
 
 `screens/` holds the home page's app screens, light and dark: 640px WebP, shot in the iPhone 17 Simulator from a debug build with made-up sample data. Reshoot them when those screens change.
 
-`og.png`, `og-invite.png` (`/e/`) and `og-hi.png` (`/hi/`, `/add/`) are the 1200x630 previews that show when a link is shared. The flyers on the home page use the app's own inks and lettering.
+`og.png`, `og-invite.png` (`/e/`) and `og-hi.png` (`/hi/`) are the 1200x630 previews that show when a link is shared. The flyers on the home page use the app's own inks and lettering.
 
 Shared styling lives in `styles.css`. Brand tokens (colors, the system font, the web motif) mirror `Palette.swift` and `SpooderBrand.swift` in the app repo. Every page's footer carries the legal name "Spooder LLC" and the contact link.

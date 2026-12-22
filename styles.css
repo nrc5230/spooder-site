@@ -264,12 +264,23 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .closing p a { font-weight: 600; }
 .closing .hero-cta { margin-top: 1.5rem; }
 .closing .button { color: var(--on-accent); font-weight: 700; }
-.closing .maker { margin-top: 2.5rem; font-size: 0.9375rem; }
 .wide .site-header { max-width: 64rem; }
 
 @media (max-width: 760px) {
-  .principles, .posters, .pair { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .poster { aspect-ratio: auto; min-height: 24rem; }
+  .principles, .pair { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  /* One flyer at a time, with the next one peeking in, like the screens. */
+  .posters {
+    grid-template-columns: repeat(3, 17rem);
+    gap: 1rem;
+    margin: 0 -1.25rem;
+    padding: 0 1.25rem 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding: 0 1.25rem;
+    scrollbar-width: none;
+  }
+  .posters::-webkit-scrollbar { display: none; }
+  .poster { scroll-snap-align: start; }
   .pair { gap: 2.5rem; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding: 1.25rem 0 3rem; }
   /* One screen at a time, with the next one peeking in. */
