@@ -157,7 +157,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2rem;
 }
-.screen-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 12px; }
 .screen { text-align: center; counter-increment: step; }
 .screen h3 { margin-top: 1.625rem; }
 .screen h3::before { content: counter(step) ". "; color: var(--accent); }
@@ -267,35 +266,29 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 
 @media (max-width: 760px) {
   .principles, .pair { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  /* One flyer at a time, with the next one peeking in, like the screens. */
-  .posters {
-    grid-template-columns: repeat(3, 17rem);
-    gap: 1rem;
-    margin: 0 -1.25rem;
-    padding: 0 1.25rem 2rem;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-    scroll-padding: 0 1.25rem;
-    scrollbar-width: none;
-  }
-  .posters::-webkit-scrollbar { display: none; }
-  .poster { scroll-snap-align: start; }
+  /* Nothing swipes on a phone: the flyers stack, cut down to their words. */
+  .posters { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .poster { aspect-ratio: auto; padding: 2.25rem 1.25rem 1.25rem; }
+  .home .face-tall h3 { font-size: 3.25rem; }
+  .home .face-round h3, .home .face-serif h3 { font-size: 2.25rem; }
   .pair { gap: 2.5rem; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding: 1.25rem 0 3rem; }
-  /* One screen at a time, with the next one peeking in. */
-  .screen-row {
-    grid-template-columns: repeat(4, 15rem);
-    justify-content: start;
-    gap: 1.75rem;
-    margin: 0 -1.25rem;
-    padding: 0.5rem max(1.75rem, calc(50vw - 7.5rem)) 1rem;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-  .screen-row::-webkit-scrollbar { display: none; }
-  .screen { scroll-snap-align: center; }
+  .screen-row { gap: 1.25rem; }
+  .screen h3 { margin-top: 1.125rem; }
+  .screen p { font-size: 0.9375rem; line-height: 1.45; text-wrap: balance; }
+  .screen img { box-shadow: 0 0 0 4px var(--page), 0 0 0 5px var(--rule), 0 12px 28px var(--icon-shadow); }
   .band { padding: 2rem 0 2.5rem; }
+}
+
+/* A phone held upright: the four screens go two by two. */
+@media (max-width: 560px) {
+  .screen-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.25rem; }
+}
+
+/* The narrowest iPhones, and Display Zoom */
+@media (max-width: 350px) {
+  .site-header { padding-left: 1rem; padding-right: 1rem; gap: 0.5rem; }
+  .site-nav { gap: 0.75rem; font-size: 0.875rem; }
 }
 
 /* Inner pages */
