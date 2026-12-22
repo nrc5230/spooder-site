@@ -191,6 +191,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .home li p { color: var(--muted); text-wrap: pretty; }
 
 /* Beliefs, printed as the app prints a flyer: its inks and its lettering */
+.section-title + .section-note { margin: -0.75rem 0 1.5rem; color: var(--muted); }
 .posters { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .poster {
   position: relative;
