@@ -6,7 +6,7 @@ Plain HTML, no build step. Pages:
 
 | Path | File |
 |---|---|
-| `/` | `index.html` — landing page: hero with the no-signal drawing, how it works (on app screens), "What I believe" (three flyers), privacy ("Your nights are your business"), hosting and the spider. Keep claims true to the app, e.g. the Featured disclosure and the Bluetooth best-effort caveat |
+| `/` | `index.html` — landing page: hero with the no-signal drawing, how it works (on app screens), "What I believe" (three flyers), privacy ("Your nights are your business") and the spider. The humor is dry and deadpan; the privacy, security and payment lines stay straight. Keep claims true to the app, e.g. the Featured disclosure and the Bluetooth best-effort caveat |
 | `/about/` | `about/index.html` — about Spooder LLC and the founder |
 | `/contact/` | `contact/index.html` — "Say hi" (nick@spooder.app) |
 | `/privacy/` | `privacy/index.html` — privacy policy for the site and the app |
